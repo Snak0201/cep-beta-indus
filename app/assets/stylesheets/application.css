@@ -8,3 +8,19 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+header {
+  margin-bottom: 1em;
+  background-color: #0c7bbb;
+  color: white;
+}
+
+main {
+  margin-left: 1em;
+}
+
+footer {
+  margin-top: 1em;
+  background-color: #7f1184;
+  color: white;
+}

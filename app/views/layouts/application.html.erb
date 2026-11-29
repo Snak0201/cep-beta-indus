@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title><%= content_for(:title) || "Cep Beta Indus" %></title>
+    <title><%= content_for(:title) || "βインディの星明かり" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="application-name" content="Cep Beta Indus">
@@ -24,6 +24,8 @@
   </head>
 
   <body>
-    <%= yield %>
+    <header>βインディの星明かり</header>
+    <main><%= yield %></main>
+    <footer>beta-indus</footer>
   </body>
 </html>
