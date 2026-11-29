@@ -24,7 +24,10 @@
   </head>
 
   <body>
-    <header>βインディの星明かり</header>
+    <header>
+      <%= link_to (image_tag "logo.png", class: "logo"), root_path %>
+      <span>βインディの星明かり</span>
+    </header>
     <main><%= yield %></main>
     <footer>beta-indus</footer>
   </body>

@@ -13,6 +13,16 @@ header {
   margin-bottom: 1em;
   background-color: #0c7bbb;
   color: white;
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+
+  .logo {
+    width: 60px;
+    height: 60px;
+    margin-right: 0.5em;
+    vertical-align: center;
+  }
 }
 
 main {
@@ -21,6 +31,7 @@ main {
 
 footer {
   margin-top: 1em;
-  background-color: #7f1184;
-  color: white;
+  padding: 0.5em 0;
+  background-color: #fff03c;
+  text-align: center;
 }
