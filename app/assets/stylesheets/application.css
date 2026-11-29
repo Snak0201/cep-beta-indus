@@ -8,3 +8,68 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+header {
+  margin-bottom: 1em;
+  background-color: #0c7bbb;
+  color: white;
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+
+  .logo {
+    width: 60px;
+    height: 60px;
+    margin-right: 0.5em;
+    vertical-align: center;
+  }
+}
+
+main {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1em;
+  box-sizing: border-box;
+}
+
+footer {
+  margin-top: 1em;
+  padding: 0.5em 0;
+  background-color: #fff03c;
+  text-align: center;
+}
+
+.home {
+  .logo {
+    text-align: center;
+
+    .logo-img {
+      width: 90%;
+      max-width: 500px;
+    }
+  }
+  .producer {
+    line-height: 1.6;
+
+    .temari {
+      background-color: #0c7bbb;
+      color: white;
+    }
+    .roco {
+      background-color: #fff03c;
+    }
+    .mao {
+      background-color: #7f1184;
+      color: white;
+    }
+    .tsubame {
+      background-color: #7b68ee;
+      color: white;
+    }
+    .julia {
+      background-color: #d7385f;
+      color: white;
+    }
+  }
+}
