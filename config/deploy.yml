@@ -2,12 +2,12 @@
 service: cep_beta_indus
 
 # Name of the container image (use your-user/app-name on external registries).
-image: cep_beta_indus
+image: snak0201/cep_beta_indus
 
 # Deploy to these servers.
 servers:
   web:
-    - 192.168.0.1
+    - 160.251.209.6
   # job:
   #   hosts:
   #     - 192.168.0.1
@@ -20,9 +20,9 @@ servers:
 #
 # Don't use this when deploying to multiple web servers (then you have to terminate SSL at your load balancer).
 #
-# proxy:
-#   ssl: true
-#   host: app.example.com
+proxy:
+  ssl: true
+  host: beta-indus.net
 
 # Where you keep your container images.
 registry:
