@@ -10,5 +10,50 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 0) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_05_092722) do
+  create_table "categories", force: :cascade do |t|
+    t.string "name", null: false
+    t.string "color"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  create_table "characters", force: :cascade do |t|
+    t.string "name", null: false
+    t.string "color", null: false
+    t.date "birthday"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  create_table "performer_members", force: :cascade do |t|
+    t.integer "performer_id", null: false
+    t.integer "character_id", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["character_id"], name: "index_performer_members_on_character_id"
+    t.index ["performer_id"], name: "index_performer_members_on_performer_id"
+  end
+
+  create_table "performers", force: :cascade do |t|
+    t.string "name"
+    t.string "type", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
+
+  create_table "songs", force: :cascade do |t|
+    t.integer "category_id", null: false
+    t.integer "performer_id", null: false
+    t.string "title", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["category_id"], name: "index_songs_on_category_id"
+    t.index ["performer_id"], name: "index_songs_on_performer_id"
+  end
+
+  add_foreign_key "performer_members", "characters"
+  add_foreign_key "performer_members", "performers"
+  add_foreign_key "songs", "categories"
+  add_foreign_key "songs", "performers"
 end
