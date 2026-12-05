@@ -2,10 +2,10 @@
 
 one:
   name: MyString
-  color: MyString
+  color: "#000000"
   birthday: 2026-12-05
 
 two:
   name: MyString
-  color: MyString
+  color: "#ffffff"
   birthday: 2026-12-05

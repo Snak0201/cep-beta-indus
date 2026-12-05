@@ -2,8 +2,8 @@
 
 one:
   name: MyString
-  color: MyString
+  color: "#000000"
 
 two:
   name: MyString
-  color: MyString
+  color: "#ffffff"
