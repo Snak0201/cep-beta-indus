@@ -20,7 +20,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_05_092722) do
 
   create_table "characters", force: :cascade do |t|
     t.string "name", null: false
-    t.string "color", null: false
+    t.string "color"
     t.date "birthday"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false

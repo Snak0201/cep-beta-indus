@@ -2,8 +2,8 @@
 
 one:
   name: MyString
-  type: solo
+  solo: true
 
 two:
   name: MyString
-  type: unit
+  solo: false
