@@ -1,6 +1,18 @@
 # Omakase Ruby styling for Rails
 inherit_gem: { rubocop-rails-omakase: rubocop.yml }
 
+# Minitest-specific cops
+plugins:
+  - rubocop-minitest
+
+# Enable newly added cops by default
+AllCops:
+  NewCops: enable
+
+# Allow more assertions per test (the import task tests check many results at once)
+Minitest/MultipleAssertions:
+  Max: 8
+
 # Overwrite or add rules to create your own house style
 #
 # # Use `[a, [b, c]]` not `[ a, [ b, c ] ]`
