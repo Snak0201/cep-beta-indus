@@ -52,6 +52,9 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+
+  # Minitest-specific RuboCop cops [https://github.com/rubocop/rubocop-minitest]
+  gem "rubocop-minitest", require: false
 end
 
 group :development do
@@ -64,3 +67,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "csv", "~> 3.3"
